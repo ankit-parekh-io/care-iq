@@ -1,0 +1,5 @@
+{
+ "F01":{"clinical":{"visit":"V11","note":"Intake filed","followup":"Review queued"},"pharmacy":{"listed":["Mock-A","Mock-C"],"excluded":["Mock-A"]},"billing":{"invoice":"INV-01","status":"Pending"}},
+ "F02":{"clinical":{"visit":"V12","note":"Transfer received","followup":null},"pharmacy":{"listed":["Mock-D"],"excluded":[]},"billing":{"invoice":"INV-02","status":"Filed"}},
+ "F03":{"clinical":{"visit":"V13","note":"Handoff filed","followup":"Review queued"},"pharmacy":{"listed":["Mock-E"],"excluded":["Mock-Z"]},"billing":{"invoice":"INV-03","status":"Pending"}}
+}
